@@ -47,7 +47,7 @@ public class CryptographyApplication implements CommandLineRunner {
     public void run(String... args) throws Exception {
         UserDetails userDetails = org.springframework.security.core.userdetails.User
                 .withUsername("admin")
-                .password("Asdfgh123456")
+                .password("Aa123456")
                 .roles("ADMIN")
                 .build();
         userDetailManager.createUser(userDetails);
