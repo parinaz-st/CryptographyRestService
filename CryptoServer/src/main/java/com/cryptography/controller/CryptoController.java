@@ -1,7 +1,7 @@
 package com.cryptography.controller;
 
 import com.cryptography.dto.*;
-import com.cryptography.dto.Request.DecryptReqDto;
+import com.cryptography.dto.request.DecryptReqDto;
 import com.cryptography.service.CryptoService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;

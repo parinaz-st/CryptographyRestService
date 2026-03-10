@@ -1,4 +1,4 @@
-package com.cryptography.dto.Request;
+package com.cryptography.dto.request;
 
 import java.util.Base64;
 
