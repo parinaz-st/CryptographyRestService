@@ -1,6 +1,6 @@
 package com.cryptography.dto;
 
-public class EncryptReqDto {
+public class EncryptRequestDto {
     private String plainText;
 
     public String getPlainText() {

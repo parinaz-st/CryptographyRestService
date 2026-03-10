@@ -38,7 +38,7 @@ public class CryptoController {
     }
 
     @PostMapping("/encrypt")
-    public ResponseEntity<EncryptResDto> encryptString(@RequestBody EncryptReqDto encryptReqDto)
+    public ResponseEntity<EncryptResDto> encryptString(@RequestBody EncryptRequestDto encryptReqDto)
     {
         String result = cryptoService.encryptString(encryptReqDto.getPlainText());
         EncryptResDto encryptResDto = new EncryptResDto();
