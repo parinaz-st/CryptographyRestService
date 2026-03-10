@@ -1,5 +1,7 @@
 package com.cryptography.dto;
 
+import java.util.Base64;
+
 public class DecryptReqDto {
 
     private String cipherText;
@@ -12,4 +14,7 @@ public class DecryptReqDto {
         this.cipherText = cipherText;
     }
 
+    private String getBase64OfCipherTest(){
+        return Base64.getEncoder().encodeToString(cipherText.getBytes());
+    }
 }
