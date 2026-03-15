@@ -1,19 +1,8 @@
 package com.cryptography.codetrackertest.dependencyinjection.newclass;
 
 public class Main {
-    int a;
-    int b;
-
-    int sum() {
-        return a + b;
+    Calculator calculator = new Calculator();
+    String print(){
+        return String.valueOf(calculator.print());
     }
-
-    int subtract() {
-        return a - b;
-    }
-
-    String print() {
-        return String.valueOf(sum());
-    }
-
 }
