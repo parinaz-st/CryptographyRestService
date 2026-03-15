@@ -1,22 +1,14 @@
 package com.cryptography.codetrackertest.dependencyinjection.autowired;
 
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 
 @Component
 public class Main {
-    int a;
-    int b;
-
-    int sum() {
-        return a + b;
-    }
-
-    int subtract() {
-        return a - b;
-    }
-
-    String print() {
-        return String.valueOf(sum());
+    @Autowired
+    Calculator calculator;
+    String print(){
+        return String.valueOf(calculator.print());
     }
 
 }
