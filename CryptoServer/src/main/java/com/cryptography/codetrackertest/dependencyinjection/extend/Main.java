@@ -1,24 +1,13 @@
 package com.cryptography.codetrackertest.dependencyinjection.extend;
 
-public class Main {
-    private int a;
-    private int b;
+public class Main extends Calculator{
 
     public Main(int a, int b) {
-        this.a = a;
-        this.b = b;
-    }
-
-    public int sum() {
-        return a + b;
-    }
-
-    public int subtract() {
-        return a - b;
+        super(a, b);
     }
 
     public String print() {
-        return String.valueOf(sum());
+        return String.valueOf(super.print());
     }
 
 }
