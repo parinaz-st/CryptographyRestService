@@ -1,20 +1,12 @@
 package com.cryptography.codetrackertest.dependencyinjection.functionalinterface;
 
+import java.util.function.Supplier;
+
 public class Main {
-
-    public Main() {
-    }
-
-    public int sum(int a, int b) {
-        return a + b;
-    }
-
-    public int subtract(int a, int b) {
-        return a - b;
-    }
+    Supplier<Calculator> supplier = Calculator::new;
 
     public String print(int a, int b) {
-        return String.valueOf(sum(a, b));
+        return String.valueOf(supplier.get().sum(a, b));
     }
-
+    
 }
