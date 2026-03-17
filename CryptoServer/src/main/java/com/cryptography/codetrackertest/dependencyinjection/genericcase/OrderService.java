@@ -1,17 +1,14 @@
 package com.cryptography.codetrackertest.dependencyinjection.genericcase;
 
+import java.util.ArrayList;
+import java.util.List;
+
 public class OrderService {
 
-    private String serviceName;
-    private String servicePrice;
-
-    public OrderService(String serviceName, String servicePrice) {
-        this.serviceName = serviceName;
-        this.servicePrice = servicePrice;
-    }
-
+    private List<ServiceInfo> serviceInfoList = new ArrayList<>();
     public void printOrderDetail(){
-        System.out.printf("Service Name: " + this.serviceName);
-        System.out.printf("Service Price: " + this.servicePrice);
+       for(ServiceInfo si : serviceInfoList){
+           si.printOrderDetail();
+       }
     }
 }
