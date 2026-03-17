@@ -3,8 +3,8 @@ package com.cryptography.codetrackertest.variabletracking;
 public class Main {
 
     public int calculate() {
-        int result = 10;
-        result += 5;
-        return result;
+        int num = 10;
+        num += 5;
+        return num;
     }
 }
