@@ -4,7 +4,7 @@ public class Main {
     public String greetings(){
         return "Hello World";
     }
-    public String goodbye(){
-        return "Good Bye!";
-    }
+//    public String goodbye(){
+//        return "Good Bye!";
+//    }
 }
