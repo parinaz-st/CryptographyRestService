@@ -4,7 +4,8 @@ import java.util.Random;
 
 public class Main {
     public static void main(String[] args) {
-        int m , n = 0;
+        int m = 0;
+        int n = 0;
 
         m = new Random().nextInt();
         n = new Random().nextInt();
