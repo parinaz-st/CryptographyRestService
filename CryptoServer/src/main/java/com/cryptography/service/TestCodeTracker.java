@@ -7,9 +7,9 @@ import java.util.List;
 public class TestCodeTracker {
     private void testCommentedOutAndUncomentMultiStatement2() {
         for (int i = 0; i < 10; i++) {
-//            System.out.println("Parinaz Sattarzadeh ");
-//            System.out.println("Hello World!");
-//            i++;
+            System.out.println("Parinaz Sattarzadeh ");
+            System.out.println("Hello World!");
+            i++;
         }
     }
 
