@@ -36,12 +36,12 @@ public class TestCodeTracker {
         } while (i++ < 11);
     }
     private void ifBlockWithItsStatementsGetsUncommented(){
-//        if(true){
-//            for (int i = 0; i < 10; i++) {
-//                System.out.println("Parinaz Sattarzadeh Tehran");
-//                System.out.println("Behnam");
-//            }
-//        }
+        if(true){
+            for (int i = 0; i < 10; i++) {
+                System.out.println("Parinaz Sattarzadeh Tehran");
+                System.out.println("Behnam");
+            }
+        }
         System.out.println("something  outside of the block to check the nonMappedLeaves");
     }
     private void ifBlockAndOneStatementGetsUncommented(){
