@@ -12,6 +12,13 @@ public class TestCodeTracker {
             i++;
         }
     }
+    private void testCommentedOutAndUncomentMultiStatementSimiliar() {
+        for (int i = 0; i < 10; i++) {
+            System.out.println("Parinaz Sattarzadeh ");
+            System.out.println("Hello World!");
+            i++;
+        }
+    }
 
     private void ifblockGetsUncommented(){
         if(true){
