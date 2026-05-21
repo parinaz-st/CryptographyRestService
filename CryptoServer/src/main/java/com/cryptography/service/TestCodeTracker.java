@@ -14,12 +14,12 @@ public class TestCodeTracker {
     }
 
     private void ifblockGetsUncommented(){
-        if(true){
+//        if(true){
             for (int i = 0; i < 10; i++) {
                 System.out.println("Parinaz Sattarzadeh Tehran");
                 System.out.println("Behnam");
             }
-        }
+//        }
         System.out.println("something  outside of the block to check the nonMappedLeaves");
     }
     private void ifBracketLineChange(){
