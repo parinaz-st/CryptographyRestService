@@ -170,7 +170,7 @@ public class TestCodeTracker {
     }
     private void simpleBlockBodyChange(){
         if(true){
-            System.out.println("Parinaz");
+            int i = 0;
         }
     }
 }
