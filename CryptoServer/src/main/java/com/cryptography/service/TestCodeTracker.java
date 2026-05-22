@@ -173,4 +173,9 @@ public class TestCodeTracker {
             int i = 0;
         }
     }
+    private void ifBlockRemainsCOmmentedThrough2commitsThenUncommented(){
+        if(true){
+            int i = 0;
+        }
+    }
 }
