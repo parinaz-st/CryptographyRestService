@@ -168,4 +168,9 @@ public class TestCodeTracker {
             System.out.println("Parinaz Sattarzadeh Tehran");
         }
     }
+    private void simpleBlockBodyChange(){
+        if(true){
+            System.out.println("Parinaz");
+        }
+    }
 }
