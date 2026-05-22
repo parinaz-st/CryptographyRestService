@@ -174,11 +174,11 @@ public class TestCodeTracker {
         }
     }
     private void ifBlockRemainsCOmmentedThrough2commitsThenUncommented(){
-//        if(true){
-//            int i = 0;
-//        }
+        if(true){
+            int i = 0;
+        }
     }
     private void alakiMethodAdded(){
-        
+
     }
 }
